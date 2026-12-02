@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Trisha Paula Gamido — Graphic Designer & Visual Creative based in Davao City, Philippines." />
+  <meta name="keywords" content="Graphic Designer, Visual Designer, Portfolio, Branding, Davao, Philippines" />
+  <meta name="author" content="Trisha Paula A. Gamido" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Trisha Paula Gamido — Graphic Designer" />
+  <meta property="og:description" content="Crafting pixel-perfect visuals and creative designs from Davao City." />
+  <meta property="og:type" content="website" />
+
+  <title>Trisha Paula Gamido — Graphic Designer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">TP</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-follower" aria-hidden="true"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">TP<span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle theme">
+          <i class="ri-sun-line" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="btn-primary btn-sm">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#education" class="mobile-link">Education</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO ░░ -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="noise-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Available for opportunities · Davao City, PH
+        </div>
+
+        <h1 class="hero-name reveal">
+          <span class="line">Trisha</span>
+          <span class="line">Gamido<span class="accent-dot">.</span></span>
+        </h1>
+
+        <div class="hero-titles reveal">
+          <span class="title-item active">Graphic Designer</span>
+          <span class="title-sep">·</span>
+          <span class="title-item">Layout Artist</span>
+          <span class="title-sep">·</span>
+          <span class="title-item">Aspiring UI/UX Designer</span>
+        </div>
+
+        <p class="hero-bio reveal">
+          Hi, I'm Trisha. A creative designer specializing in graphics, layouts, advertisements, and digital experiences.
+          Passionate about visual communication, digital design, user experience, and technology.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn-primary">View Projects <i class="ri-arrow-right-line"></i></a>
+          <a href="RESUME1-GAMIDO__TRISHA.pdf" download class="btn-ghost">Download CV <i class="ri-download-line"></i></a>
+          <a href="#contact" class="btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="5">0</span>+
+            <span class="stat-label">Awards Won</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span>+
+            <span class="stat-label">Years in Design</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Languages Spoken</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+         <img src="TP.png" alt="Trisha Paula Gamido">
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <div class="scroll-wheel"></div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-label reveal">About Me</div>
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="section-title reveal">Designing with <em>heart</em>, winning with craft.</h2>
+            <p class="body-text reveal">
+              I'm Trisha Paula A. Gamido — a Graphic Designer and BTVTEd Computer Programming student
+              at City College of Davao. I've been creating visuals since 2022, competing in design
+              competitions, and turning ideas into polished, award-winning creative work.
+            </p>
+      
+            <div class="philosophy-card glass reveal">
+              <i class="ri-quill-pen-line philosophy-icon"></i>
+              <div>
+                <strong>Design Philosophy</strong>
+                <p>Great design doesn't just look good — it communicates clearly, builds trust, and makes people feel something. Every line, color, and font choice has intention behind it.</p>
+              </div>
+            </div>
+
+            <div class="strengths reveal">
+              <div class="strength-item"><i class="ri-palette-line"></i> Graphic Designing</div>
+              <div class="strength-item"><i class="ri-customer-service-line"></i> Customer Service</div>
+              <div class="strength-item"><i class="ri-focus-3-line"></i> Multitasking</div>
+              <div class="strength-item"><i class="ri-team-line"></i> Classroom Assistance</div>
+              <div class="strength-item"><i class="ri-cup-line"></i> Coffee Bartending</div>
+            </div>
+          </div>
+
+          <div class="about-cards reveal">
+            <div class="about-card glass">
+              <div class="card-icon"><i class="ri-award-line"></i></div>
+              <h3>Career Objective</h3>
+              <p>To grow as a Graphic Designer in a creative environment where I can apply my skills in visual communication, contribute to impactful design projects, and continuously develop my craft.</p>
+            </div>
+            <div class="about-card glass">
+              <div class="card-icon"><i class="ri-graduation-cap-line"></i></div>
+              <h3>Currently Studying</h3>
+              <p>BTVTEd — Major in Computer Programming at City College of Davao. Merging technical skills with creative design for a full-spectrum perspective.</p>
+            </div>
+            <div class="about-card glass accent-card">
+              <div class="card-icon"><i class="ri-translate-2"></i></div>
+              <h3>Languages</h3>
+              <ul class="strength-list">
+                <li>English</li>
+                <li>Tagalog</li>
+                <li>Bisaya</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SKILLS ░░ -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="section-label reveal">Expertise</div>
+        <h2 class="section-title reveal">Skills &amp; Tools</h2>
+        <p class="section-sub reveal">A focused set of creative and professional skills I use to deliver impactful design work.</p>
+
+        <div class="skills-grid">
+
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="ri-palette-2-line"></i></div>
+              <h3>Graphic Design</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Adobe Photoshop</span>
+              <span class="skill-tag">Adobe Illustrator</span>
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">Poster Making</span>
+              <span class="skill-tag">Logo Design</span>
+              <span class="skill-tag">Book Cover Design</span>
+              <span class="skill-tag">Branding</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="ri-layout-masonry-line"></i></div>
+              <h3>UI/UX Design</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Wireframing</span>
+              <span class="skill-tag">Prototyping</span>
+              <span class="skill-tag">User Research</span>
+              <span class="skill-tag">Design Systems</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="ri-code-s-slash-line"></i></div>
+              <h3>Web Skills</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Responsive Web</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass reveal">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon"><i class="ri-user-star-line"></i></div>
+              <h3>Professional Skills</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Customer Service</span>
+              <span class="skill-tag">Classroom Assistance</span>
+              <span class="skill-tag">Coffee Bartending</span>
+              <span class="skill-tag">Multitasking</span>
+              <span class="skill-tag">Team Collaboration</span>
+              <span class="skill-tag">Leadership</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Proficiency Bars -->
+        <div class="proficiency reveal">
+          <h3 class="prof-title">Core Proficiencies</h3>
+          <div class="prof-grid">
+            <div class="prof-item">
+              <div class="prof-label"><span>Adobe Photoshop</span><span>85%</span></div>
+              <div class="prof-bar"><span style="--w:85%"></span></div>
+            </div>
+            <div class="prof-item">
+              <div class="prof-label"><span>Adobe Illustrator</span><span>80%</span></div>
+              <div class="prof-bar"><span style="--w:80%"></span></div>
+            </div>
+            <div class="prof-item">
+              <div class="prof-label"><span>Canva</span><span>95%</span></div>
+              <div class="prof-bar"><span style="--w:95%"></span></div>
+            </div>
+            <div class="prof-item">
+              <div class="prof-label"><span>Logo & Brand Design</span><span>82%</span></div>
+              <div class="prof-bar"><span style="--w:82%"></span></div>
+            </div>
+            <div class="prof-item">
+              <div class="prof-label"><span>HTML/CSS</span><span>70%</span></div>
+              <div class="prof-bar"><span style="--w:70%"></span></div>
+            </div>
+            <div class="prof-item">
+              <div class="prof-label"><span>Poster Making</span><span>90%</span></div>
+              <div class="prof-bar"><span style="--w:90%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PROJECTS ░░ -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <div class="section-label reveal">Portfolio</div>
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <p class="section-sub reveal">A selection of competition-winning and personal design work that showcases my creative range and process.</p>
+
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="graphic">Graphic</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card glass reveal" data-category="graphic">
+            <div class="project-img">
+              <div class="project-placeholder"><i class="ri-layout-masonry-line"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn-icon-lg" aria-label="View Case Study"><i class="ri-eye-line"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="ptag">🏆 Champion</span>
+                <span class="ptag">Canva</span>
+                <span class="ptag">Poster</span>
+              </div>
+              <h3 class="project-title">BTVTEd Poster Making — 2023</h3>
+              <p class="project-desc">Champion entry for the BTVTEd Poster Making competition. Designed a visually compelling poster using strong typographic hierarchy, strategic color, and clear messaging.</p>
+              <div class="project-links">
+                <a href="#" class="btn-primary btn-sm">Case Study <i class="ri-arrow-right-line"></i></a>
+                <a href="#" class="btn-ghost btn-sm">View Design <i class="ri-external-link-line"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="branding">
+            <div class="project-img">
+              <div class="project-placeholder"><i class="ri-shield-star-line"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn-icon-lg" aria-label="View Case Study"><i class="ri-eye-line"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="ptag">🏆 Champion</span>
+                <span class="ptag">Logo Design</span>
+                <span class="ptag">Branding</span>
+              </div>
+              <h3 class="project-title">CCD Library Logo — 2023</h3>
+              <p class="project-desc">Champion entry for the City College of Davao Library Logo Making contest. Designed a clean, professional logo representing knowledge, access, and institutional identity.</p>
+              <div class="project-links">
+                <a href="#" class="btn-primary btn-sm">Case Study <i class="ri-arrow-right-line"></i></a>
+                <a href="#" class="btn-ghost btn-sm">View Design <i class="ri-external-link-line"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="graphic">
+            <div class="project-img">
+              <div class="project-placeholder"><i class="ri-lightbulb-flash-line"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn-icon-lg" aria-label="View Case Study"><i class="ri-eye-line"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="ptag">🏆 Champion</span>
+                <span class="ptag">Innovation</span>
+                <span class="ptag">Exhibit Design</span>
+              </div>
+              <h3 class="project-title">BTVTEd Innovation Exhibit — 2024</h3>
+              <p class="project-desc">Champion entry for the BTVTEd Innovation Exhibit. Combined creative visual design with concept communication to present an innovative student project effectively.</p>
+              <div class="project-links">
+                <a href="#" class="btn-primary btn-sm">Case Study <i class="ri-arrow-right-line"></i></a>
+                <a href="#" class="btn-ghost btn-sm">View Design <i class="ri-external-link-line"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="graphic">
+            <div class="project-img">
+              <div class="project-placeholder"><i class="ri-book-open-line"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn-icon-lg" aria-label="View Case Study"><i class="ri-eye-line"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="ptag">🥇 1st Place</span>
+                <span class="ptag">Book Cover</span>
+                <span class="ptag">Layout Design</span>
+              </div>
+              <h3 class="project-title">CCD Book Cover Design — 2024</h3>
+              <p class="project-desc">1st Place in the CCD Book Cover Designing competition. Created a compelling cover that balances aesthetic appeal with the tone and message of the publication.</p>
+              <div class="project-links">
+                <a href="#" class="btn-primary btn-sm">Case Study <i class="ri-arrow-right-line"></i></a>
+                <a href="#" class="btn-ghost btn-sm">View Design <i class="ri-external-link-line"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal" data-category="ui">
+            <div class="project-img">
+              <div class="project-placeholder"><i class="ri-window-line"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn-icon-lg" aria-label="View Case Study"><i class="ri-eye-line"></i></a>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="ptag">Figma</span>
+                <span class="ptag">UI/UX</span>
+                <span class="ptag">Academic</span>
+              </div>
+              <h3 class="project-title">Academic UI/UX Case Study</h3>
+              <p class="project-desc">Designed a mobile app UI/UX case study for a BTVTEd academic project — including user research, wireframes, and high-fidelity prototype for a campus resource system.</p>
+              <div class="project-links">
+                <a href="#" class="btn-primary btn-sm">Case Study <i class="ri-arrow-right-line"></i></a>
+                <a href="#" class="btn-ghost btn-sm">View Prototype <i class="ri-external-link-line"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ DESIGN PROCESS ░░ -->
+    <section id="process" class="section process">
+      <div class="container">
+        <div class="section-label reveal">How I Work</div>
+        <h2 class="section-title reveal">Design Process</h2>
+        <p class="section-sub reveal">Every great design follows a thoughtful process. Here's how I approach each project from brief to final delivery.</p>
+
+        <div class="process-track">
+          <div class="process-line"></div>
+          <div class="process-steps">
+
+            <div class="process-step reveal">
+              <div class="step-num glass">01</div>
+              <div class="step-icon"><i class="ri-search-eye-line"></i></div>
+              <h3>Research</h3>
+              <p>Understanding the purpose, audience, and context before opening any design tool.</p>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num glass">02</div>
+              <div class="step-icon"><i class="ri-mind-map"></i></div>
+              <h3>Planning</h3>
+              <p>Defining the visual direction, mood board, and layout structure before designing.</p>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num glass">03</div>
+              <div class="step-icon"><i class="ri-draft-line"></i></div>
+              <h3>Wireframing</h3>
+              <p>Rough sketches and digital wireframes to map out composition and visual flow.</p>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num glass">04</div>
+              <div class="step-icon"><i class="ri-pen-nib-line"></i></div>
+              <h3>Designing</h3>
+              <p>High-fidelity design execution using the right tools, colors, and typography.</p>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num glass">05</div>
+              <div class="step-icon"><i class="ri-test-tube-line"></i></div>
+              <h3>Testing</h3>
+              <p>Reviewing, gathering feedback, and iterating until the design hits the mark.</p>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num glass">06</div>
+              <div class="step-icon"><i class="ri-rocket-line"></i></div>
+              <h3>Final Delivery</h3>
+              <p>Exporting clean, organized files and presenting the finished work with confidence.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EXPERIENCE ░░ -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <div class="section-label reveal">Background</div>
+        <h2 class="section-title reveal">Work Experience</h2>
+
+        <div class="exp-timeline">
+
+          <div class="exp-item reveal">
+            <div class="exp-dot"></div>
+            <div class="exp-card glass">
+              <div class="exp-header">
+                <div>
+                  <h3>Barista</h3>
+                  <span class="exp-company">Mosun Coffee · Part-time</span>
+                </div>
+                <span class="exp-date">Jan 2025 – Nov 2025</span>
+              </div>
+              <p>Worked as a barista at Mosun Coffee, developing strong customer service, time management, and multitasking skills in a fast-paced environment while maintaining product quality and a positive customer experience.</p>
+              <div class="exp-tags">
+                <span class="ptag">Customer Service</span>
+                <span class="ptag">Coffee Bartending</span>
+                <span class="ptag">Multitasking</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-item reveal">
+            <div class="exp-dot"></div>
+            <div class="exp-card glass">
+              <div class="exp-header">
+                <div>
+                  <h3>Daycare Teacher</h3>
+                  <span class="exp-company">Community Daycare · Volunteer / Part-time</span>
+                </div>
+                <span class="exp-date">2022 – 2023</span>
+              </div>
+              <p>Assisted in early childhood education at a local daycare center. Developed patience, communication, and classroom management skills while supporting young learners' development.</p>
+              <div class="exp-tags">
+                <span class="ptag">Classroom Assistance</span>
+                <span class="ptag">Communication</span>
+                <span class="ptag">Childcare</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-item reveal">
+            <div class="exp-dot"></div>
+            <div class="exp-card glass">
+              <div class="exp-header">
+                <div>
+                  <h3>Student Tutor</h3>
+                  <span class="exp-company">Student Tutor Services · Academic</span>
+                </div>
+                <span class="exp-date">2022 – 2023</span>
+              </div>
+              <p>Provided academic tutoring services to fellow students, reinforcing subject knowledge and developing strong communication and mentoring skills through peer-to-peer learning.</p>
+              <div class="exp-tags">
+                <span class="ptag">Tutoring</span>
+                <span class="ptag">Mentoring</span>
+                <span class="ptag">Academic Support</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EDUCATION ░░ -->
+    <section id="education" class="section education">
+      <div class="container">
+        <div class="section-label reveal">Academic</div>
+        <h2 class="section-title reveal">Education &amp; Achievements</h2>
+
+        <div class="edu-grid">
+
+          <div class="edu-card glass reveal">
+            <div class="edu-icon"><i class="ri-graduation-cap-line"></i></div>
+            <div class="edu-content">
+              <h3>BTVTEd — Computer Programming</h3>
+              <span class="edu-school">City College of Davao · Km 10. Catalunan Pequeño, Davao City</span>
+              <span class="edu-year">2023 – Present</span>
+              <p>Pursuing a Bachelor of Technical-Vocational Teacher Education majoring in Computer Programming — building skills in both front-end development and creative design thinking.</p>
+            </div>
+          </div>
+
+          <div class="edu-card glass reveal">
+            <div class="edu-icon"><i class="ri-graduation-cap-line"></i></div>
+            <div class="edu-content">
+              <h3>Senior High School — TVL Track</h3>
+              <span class="edu-school">Catalunan Pequeño National High School · Davao City</span>
+              <span class="edu-year">2020 – 2022</span>
+              <p>Completed Senior High School under the Technical-Vocational-Livelihood track. Received the Leadership Award (2022) upon graduation, recognizing outstanding service and initiative.</p>
+            </div>
+          </div>
+
+          <div class="edu-card glass reveal">
+            <div class="edu-icon cert"><i class="ri-medal-line"></i></div>
+            <div class="edu-content">
+              <h3>Leadership Award</h3>
+              <span class="edu-school">Catalunan Pequeño National High School</span>
+              <span class="edu-year">2022</span>
+              <p>Awarded the Leadership Award upon SHS graduation for demonstrating outstanding leadership, initiative, and positive influence among peers and the school community.</p>
+            </div>
+          </div>
+
+          <div class="edu-card glass reveal">
+            <div class="edu-icon cert"><i class="ri-trophy-line"></i></div>
+            <div class="edu-content">
+              <h3>Competition Awards — CCD & BTVTEd</h3>
+              <span class="edu-school">City College of Davao</span>
+              <span class="edu-year">2023 – 2024</span>
+              <p>Champion — BTVTEd Poster Making (2023) · Champion — CCD Library Logo Making (2023) · Champion — BTVTEd Innovation Exhibit (2024) · 1st Place — CCD Book Cover Designing (2024)</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TESTIMONIALS ░░ -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <div class="section-label reveal">Kind Words</div>
+        <h2 class="section-title reveal">Testimonials</h2>
+
+        <div class="testi-track reveal">
+          <div class="testi-slider" id="testiSlider">
+
+            <div class="testi-card glass">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <p>"Trisha's poster design for our competition was outstanding — clean, bold, and immediately eye-catching. She has a natural talent for visual communication that stands out among her peers."</p>
+              <div class="testi-author">
+                <div class="author-avatar">PF</div>
+                <div>
+                  <strong>Professor / Faculty</strong>
+                  <span>City College of Davao</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-card glass">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <p>"She's one of the most dedicated and creative students I've worked with. Her logo design for the library perfectly captured the identity we envisioned — professional and timeless."</p>
+              <div class="testi-author">
+                <div class="author-avatar">OC</div>
+                <div>
+                  <strong>Organization Coordinator</strong>
+                  <span>CCD Library Committee</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-card glass">
+              <div class="testi-quote"><i class="ri-double-quotes-l"></i></div>
+              <p>"Trisha brings both heart and skill to everything she creates. Working with her on the exhibit design was seamless — she understood the vision quickly and delivered beyond expectations."</p>
+              <div class="testi-author">
+                <div class="author-avatar">TC</div>
+                <div>
+                  <strong>Team Captain</strong>
+                  <span>BTVTEd Innovation Team</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="testi-controls">
+            <button class="testi-btn" id="testiPrev" aria-label="Previous"><i class="ri-arrow-left-line"></i></button>
+            <div class="testi-dots" id="testiDots"></div>
+            <button class="testi-btn" id="testiNext" aria-label="Next"><i class="ri-arrow-right-line"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ RESUME ░░ -->
+    <section id="resume" class="section resume">
+      <div class="container">
+        <div class="resume-cta glass reveal">
+          <div class="resume-cta-text">
+            <h2>Want the full picture?</h2>
+            <p>Download my resume for a complete overview of my education, experience, skills, and achievements.</p>
+          </div>
+          <a href="RESUME1-GAMIDO__TRISHA.pdf" download class="btn-primary btn-lg">
+            <i class="ri-file-download-line"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-label reveal">Get In Touch</div>
+        <h2 class="section-title reveal">Let's Create Together</h2>
+        <p class="section-sub reveal">Have a project, collaboration, or opportunity in mind? I'd love to hear from you.</p>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal">
+            <a href="mailto:gamidotrishazin@gmail.com" class="contact-card glass">
+              <i class="ri-mail-line"></i>
+              <div>
+                <span>Email</span>
+                <strong>gamidotrishazin@gmail.com</strong>
+              </div>
+            </a>
+            <a href="tel:+639307002248" class="contact-card glass">
+              <i class="ri-phone-line"></i>
+              <div>
+                <span>Phone</span>
+                <strong>+63 930 700 2248</strong>
+              </div>
+            </a>
+            <div class="contact-card glass" style="cursor:default;">
+              <i class="ri-map-pin-line"></i>
+              <div>
+                <span>Location</span>
+                <strong>Km. 12, Catalunan Pequeño, Davao City</strong>
+              </div>
+            </div>
+            <a href="https://linkedin.com/in/trisha-gamido" target="_blank" rel="noopener" class="contact-card glass">
+              <i class="ri-linkedin-box-line"></i>
+              <div>
+                <span>LinkedIn</span>
+                <strong>/in/trisha-gamido</strong>
+              </div>
+            </a>
+            <a href="https://behance.net/trishagamido" target="_blank" rel="noopener" class="contact-card glass">
+              <i class="ri-behance-line"></i>
+              <div>
+                <span>Behance</span>
+                <strong>/trishagamido</strong>
+              </div>
+            </a>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project / Collaboration / Inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or how I can help..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              Send Message <i class="ri-send-plane-line"></i>
+            </button>
+            <p class="form-note" id="formStatus"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="#hero" class="nav-logo">TP<span class="logo-dot">.</span></a>
+        <p>Crafting visuals that speak before words do.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:gamidotrishazin@gmail.com" aria-label="Email"><i class="ri-mail-line"></i></a>
+        <a href="tel:+639307002248" aria-label="Phone"><i class="ri-phone-line"></i></a>
+        <a href="https://linkedin.com/in/trisha-gamido" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-line"></i></a>
+        <a href="https://behance.net/trishagamido" target="_blank" rel="noopener" aria-label="Behance"><i class="ri-behance-line"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Trisha Paula A. Gamido. Designed &amp; built with care.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top glass" aria-label="Back to top">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
